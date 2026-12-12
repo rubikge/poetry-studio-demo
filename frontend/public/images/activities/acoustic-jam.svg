@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" fill="none">
+  <defs>
+    <linearGradient id="jam-bg" x1="0" y1="0" x2="400" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#311042" />
+      <stop offset="60%" stop-color="#581c87" />
+      <stop offset="100%" stop-color="#831843" />
+    </linearGradient>
+    <linearGradient id="guitar-wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#b45309" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+    <linearGradient id="soundhole-depth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <radialGradient id="stage-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="400" height="200" fill="url(#jam-bg)" />
+  <!-- Warm Stage Lamp Glow -->
+  <circle cx="280" cy="90" r="130" fill="url(#stage-glow)" />
+
+  <!-- Acoustic Guitar Graphic -->
+  <g transform="translate(60, 10)">
+    <!-- Guitar Neck & Headstock extending diagonally -->
+    <path d="M 120 110 L 40 40 L 50 30 L 130 100 Z" fill="#92400e" stroke="#451a03" stroke-width="2" />
+    <!-- Headstock -->
+    <polygon points="30,20 50,40 40,50 20,30" fill="#78350f" stroke="#451a03" stroke-width="2" />
+    <!-- Tuning Pegs -->
+    <circle cx="27" cy="23" r="3" fill="#e2e8f0" />
+    <circle cx="37" cy="33" r="3" fill="#e2e8f0" />
+    <circle cx="23" cy="37" r="3" fill="#e2e8f0" />
+    <circle cx="33" cy="47" r="3" fill="#e2e8f0" />
+
+    <!-- Frets -->
+    <line x1="55" y1="45" x2="65" y2="35" stroke="#cbd5e1" stroke-width="1.5" />
+    <line x1="70" y1="60" x2="80" y2="50" stroke="#cbd5e1" stroke-width="1.5" />
+    <line x1="85" y1="75" x2="95" y2="65" stroke="#cbd5e1" stroke-width="1.5" />
+    <line x1="100" y1="90" x2="110" y2="80" stroke="#cbd5e1" stroke-width="1.5" />
+
+    <!-- Guitar Body (Acoustic figure-8 silhouette) -->
+    <!-- Lower bout -->
+    <ellipse cx="180" cy="140" rx="60" ry="50" fill="url(#guitar-wood)" stroke="#451a03" stroke-width="3" />
+    <!-- Upper bout -->
+    <ellipse cx="140" cy="115" rx="45" ry="40" fill="url(#guitar-wood)" stroke="#451a03" stroke-width="3" />
+    <!-- Waist smoothing overlay -->
+    <path d="M 115 130 C 130 110, 150 110, 165 105 C 190 100, 230 120, 235 150 C 235 180, 180 190, 150 185 C 120 180, 105 150, 115 130 Z" fill="url(#guitar-wood)" stroke="#451a03" stroke-width="2" />
+
+    <!-- Soundhole rosette -->
+    <circle cx="150" cy="125" r="22" fill="url(#soundhole-depth)" stroke="#fef08a" stroke-width="3" />
+    <circle cx="150" cy="125" r="17" fill="#09090b" stroke="#78350f" stroke-width="1" />
+
+    <!-- Pickguard -->
+    <path d="M 160 125 C 175 125, 185 145, 175 160 C 165 155, 158 145, 160 125 Z" fill="#831843" opacity="0.8" />
+
+    <!-- Bridge & Saddle -->
+    <rect x="180" y="145" width="22" height="10" rx="2" fill="#451a03" stroke="#292524" stroke-width="1" />
+    <rect x="183" y="148" width="16" height="2" fill="#ffffff" />
+
+    <!-- Strings -->
+    <line x1="35" y1="35" x2="190" y2="150" stroke="#f8fafc" stroke-width="1" opacity="0.85" />
+    <line x1="33" y1="37" x2="188" y2="152" stroke="#f8fafc" stroke-width="1" opacity="0.85" />
+    <line x1="31" y1="39" x2="186" y2="154" stroke="#f8fafc" stroke-width="1" opacity="0.85" />
+  </g>
+
+  <!-- Microphone Stand and Floating Musical Notes -->
+  <g transform="translate(290, 40)">
+    <!-- Mic Stand -->
+    <line x1="40" y1="60" x2="40" y2="150" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" />
+    <line x1="40" y1="60" x2="15" y2="35" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" />
+    <!-- Dynamic Microphone -->
+    <rect x="5" y="25" width="20" height="14" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="2" transform="rotate(-35, 15, 32)" />
+
+    <!-- Musical notes -->
+    <!-- Eighth note 1 -->
+    <g transform="translate(15, -15)">
+      <circle cx="15" cy="35" r="5" fill="#facc15" />
+      <line x1="19" y1="35" x2="19" y2="15" stroke="#facc15" stroke-width="2.5" />
+      <path d="M 19 15 Q 26 18 26 25" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" />
+    </g>
+
+    <!-- Beamed notes -->
+    <g transform="translate(45, 10)">
+      <circle cx="10" cy="25" r="4.5" fill="#f43f5e" />
+      <circle cx="26" cy="20" r="4.5" fill="#f43f5e" />
+      <line x1="14" y1="25" x2="14" y2="8" stroke="#f43f5e" stroke-width="2" />
+      <line x1="30" y1="20" x2="30" y2="3" stroke="#f43f5e" stroke-width="2" />
+      <polygon points="14,8 30,3 30,7 14,12" fill="#f43f5e" />
+    </g>
+  </g>
+
+  <!-- Retro Pixel Tag / Overlay Badge -->
+  <g transform="translate(16, 16)">
+    <rect width="90" height="22" fill="#3b0764" stroke="#a855f7" stroke-width="1.5" />
+    <text x="45" y="15" font-family="monospace" font-size="10" font-weight="bold" fill="#e9d5ff" text-anchor="middle">MUSIC &amp; JAM</text>
+  </g>
+</svg>
+

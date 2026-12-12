@@ -1,0 +1,100 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', 'Geist Variable', system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+}
+
+:root {
+  --background: #FAF6F0;
+  --foreground: #1F2421;
+  --card: #FFFDF9;
+  --card-foreground: #1F2421;
+  --popover: #FFFDF9;
+  --popover-foreground: #1F2421;
+  --primary: #1B4D4B;
+  --primary-foreground: #FAF6F0;
+  --secondary: #F3ECE1;
+  --secondary-foreground: #1F2421;
+  --muted: #EFE6D8;
+  --muted-foreground: #5C5B55;
+  --accent: #7C2D36;
+  --accent-foreground: #FAF6F0;
+  --destructive: #B42318;
+  --border: #E2D7C5;
+  --input: #D8CBB8;
+  --ring: #1B4D4B;
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(27, 77, 75, 0.05), transparent 36%),
+      radial-gradient(circle at 88% 18%, rgba(124, 45, 54, 0.05), transparent 34%);
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.015em;
+    line-height: 1.18;
+  }
+
+  html {
+    @apply font-sans;
+  }
+}
+
+.font-poetry {
+  font-family: var(--font-serif);
+}
+
+/* Native dialog scroll containment */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Non-intrusive form validation feedback only after interaction */
+input:user-invalid,
+textarea:user-invalid {
+  border-color: #B42318;
+}

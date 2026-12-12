@@ -1,0 +1,152 @@
+{
+  "users": [
+    {
+      "username": "dad",
+      "display_name": "Dr. Yuri (Dad)",
+      "role_bio": "",
+      "password": "poetry",
+      "poems": [
+        {
+          "locale": "ru",
+          "title": "Я вас любил...",
+          "status": "finished",
+          "tags": "классика, лирика, память",
+          "body": "Я вас любил: любовь еще, быть может,\nВ душе моей угасла не совсем;\nНо пусть она вас больше не тревожит;\nЯ не хочу печалить вас ничем.\n\nЯ вас любил безмолвно, безнадежно,\nТо робостью, то ревностью томим;\nЯ вас любил так искренно, так нежно,\nКак дай вам бог любимой быть другим.",
+          "revisions": [
+            {
+              "version_num": 1,
+              "title": "Я вас любил (первый набросок)",
+              "status": "idea",
+              "change_note": "Голосовая заметка после дежурства",
+              "body": "Я вас любил: любовь еще, быть может,\nВ моей душе не гаснет до сих пор;\nНо пусть она вас больше не тревожит."
+            },
+            {
+              "version_num": 2,
+              "title": "Я вас любил...",
+              "status": "draft",
+              "change_note": "Добавлена вторая строфа",
+              "body": "Я вас любил: любовь еще, быть может,\nВ душе моей угасла не совсем;\nНо пусть она вас больше не тревожит;\nЯ не хочу печалить вас ничем.\n\nЯ вас любил безмолвно и с тревогой,\nТо робостью, то ревностью томим;\nЯ вас любил так искренно, так строго,\nКак дай вам бог любимой быть другим."
+            }
+          ]
+        },
+        {
+          "locale": "ru",
+          "title": "Зимнее утро",
+          "status": "finished",
+          "tags": "зима, утро, свет",
+          "body": "Мороз и солнце; день чудесный!\nЕще ты дремлешь, друг прелестный —\nПора, красавица, проснись:\nОткрой сомкнуты негой взоры\nНавстречу северной Авроры,\nЗвездою севера явись!\n\nВечор, ты помнишь, вьюга злилась,\nНа мутном небе мгла носилась;\nЛуна, как бледное пятно,\nСквозь тучи мрачные желтела,\nИ ты печальная сидела —\nА нынче... погляди в окно.",
+          "revisions": [
+            {
+              "version_num": 1,
+              "title": "Зимнее утро",
+              "status": "draft",
+              "change_note": "Первая строфа до ночного контраста",
+              "body": "Мороз и солнце; день чудесный!\nЕще ты дремлешь, друг прелестный —\nПора, красавица, проснись:\nОткрой сомкнуты негой взоры\nНавстречу северной Авроры,\nЗвездою севера явись!"
+            }
+          ]
+        },
+        {
+          "locale": "ru",
+          "title": "Узник (черновик с правками)",
+          "status": "draft",
+          "tags": "свобода, ночь, черновик",
+          "body": "Сижу за решеткой в темнице сырой.\nВскормленный в неволе орел молодой,\nМой грустный товарищ, махая крылом,\nКровавую пищу клюет под окном,\n\nКлюет, и бросает, и смотрит в окно,\nКак будто со мною задумал одно.",
+          "revisions": [
+            {
+              "version_num": 1,
+              "title": "Узник (идея)",
+              "status": "idea",
+              "change_note": "Первые две строки",
+              "body": "Сижу за решеткой в темнице сырой.\nВскормленный в неволе орел молодой."
+            },
+            {
+              "version_num": 2,
+              "title": "Узник (черновик)",
+              "status": "draft",
+              "change_note": "Сложилась первая строфа",
+              "body": "Сижу за решеткой в темнице сырой.\nВскормленный в неволе орел молодой,\nМой грустный товарищ, махая крылом,\nКровавую пищу клюет под окном."
+            }
+          ]
+        },
+        {
+          "locale": "ru",
+          "title": "Идея: Рассвет после ночного дежурства",
+          "status": "idea",
+          "tags": "больница, рассвет, дежурство",
+          "body": "Когда погаснет лампа в ординаторской,\nИ тишина укроет белый коридор,\nЗа окнами светает город пасмурный,\nИ сердце продолжает свой негромкий спор.",
+          "revisions": []
+        },
+        {
+          "locale": "en",
+          "title": "Jabberwocky",
+          "status": "finished",
+          "tags": "wonderland, ballad, classic",
+          "body": "'Twas brillig, and the slithy toves\nDid gyre and gimble in the wabe:\nAll mimsy were the borogoves,\nAnd the mome raths outgrabe.\n\n\"Beware the Jabberwock, my son!\nThe jaws that bite, the claws that catch!\nBeware the Jubjub bird, and shun\nThe frumious Bandersnatch!\"",
+          "revisions": [
+            {
+              "version_num": 1,
+              "title": "Jabberwocky (first lines)",
+              "status": "idea",
+              "change_note": "Opening stanza from Looking-Glass",
+              "body": "'Twas brillig, and the slithy toves\nDid gyre and gimble in the wabe:\nAll mimsy were the borogoves."
+            },
+            {
+              "version_num": 2,
+              "title": "Jabberwocky",
+              "status": "draft",
+              "change_note": "Added warning stanza",
+              "body": "'Twas brillig, and the slithy toves\nDid gyre and gimble in the wabe:\nAll mimsy were the borogoves,\nAnd the mome raths outgrabe.\n\n\"Beware the Jabberwock, my son!\nThe jaws that bite, the claws that catch!\nBeware the Jubjub bird, and run\nFrom the frumious Bandersnatch!\""
+            }
+          ]
+        },
+        {
+          "locale": "en",
+          "title": "The Walrus and the Carpenter",
+          "status": "finished",
+          "tags": "sea, whimsy, classic",
+          "body": "The sun was shining on the sea,\nShining with all his might:\nHe did his very best to make\nThe billows smooth and bright —\nAnd this was odd, because it was\nThe middle of the night.\n\n\"The time has come,\" the Walrus said,\n\"To talk of many things:\nOf shoes — and ships — and sealing-wax —\nOf cabbages — and kings —\nAnd why the sea is boiling hot —\nAnd whether pigs have wings.\"",
+          "revisions": [
+            {
+              "version_num": 1,
+              "title": "The Walrus and the Carpenter",
+              "status": "draft",
+              "change_note": "First stanza at midnight shore",
+              "body": "The sun was shining on the sea,\nShining with all his might:\nHe did his very best to make\nThe billows smooth and bright —\nAnd this was odd, because it was\nThe middle of the night."
+            }
+          ]
+        },
+        {
+          "locale": "en",
+          "title": "How Doth the Little Crocodile",
+          "status": "draft",
+          "tags": "river, irony, draft",
+          "body": "How doth the little crocodile\nImprove his shining tail,\nAnd pour the waters of the Nile\nOn every golden scale!\n\nHow cheerfully he seems to grin,\nHow neatly spreads his claws,\nAnd welcomes little fishes in\nWith gently smiling jaws!",
+          "revisions": [
+            {
+              "version_num": 1,
+              "title": "Little Crocodile (idea)",
+              "status": "idea",
+              "change_note": "Opening two lines",
+              "body": "How doth the little crocodile\nImprove his shining tail."
+            },
+            {
+              "version_num": 2,
+              "title": "Little Crocodile (draft)",
+              "status": "draft",
+              "change_note": "Completed first stanza",
+              "body": "How doth the little crocodile\nImprove his shining tail,\nAnd pour the waters of the Nile\nOn every golden scale!"
+            }
+          ]
+        },
+        {
+          "locale": "en",
+          "title": "Idea: Dawn After Night Shift",
+          "status": "idea",
+          "tags": "hospital, dawn, shift",
+          "body": "When the desk lamp dims inside the duty room,\nAnd quiet folds along the white corridor,\nBeyond the glass the waking city clears its gloom,\nWhile steady pulse and quiet thought begin once more.",
+          "revisions": []
+        }
+      ]
+    }
+  ]
+}

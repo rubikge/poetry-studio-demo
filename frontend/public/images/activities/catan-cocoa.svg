@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" fill="none">
+  <defs>
+    <linearGradient id="catan-bg" x1="0" y1="0" x2="400" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#451a03" />
+      <stop offset="50%" stop-color="#78350f" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <linearGradient id="hex-wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#15803d" />
+      <stop offset="100%" stop-color="#166534" />
+    </linearGradient>
+    <linearGradient id="hex-brick" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b91c1c" />
+      <stop offset="100%" stop-color="#991b1b" />
+    </linearGradient>
+    <linearGradient id="hex-wheat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eab308" />
+      <stop offset="100%" stop-color="#ca8a04" />
+    </linearGradient>
+    <linearGradient id="cocoa-mug" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="400" height="200" fill="url(#catan-bg)" />
+  <rect width="400" height="200" fill="#000" opacity="0.15" />
+
+  <!-- Wooden Table Pattern Overlay -->
+  <g opacity="0.1" stroke="#fff" stroke-width="2">
+    <line x1="0" y1="40" x2="400" y2="40" />
+    <line x1="0" y1="85" x2="400" y2="85" />
+    <line x1="0" y1="130" x2="400" y2="130" />
+    <line x1="0" y1="175" x2="400" y2="175" />
+  </g>
+
+  <!-- Hexagonal Board Game Island Layout -->
+  <g transform="translate(60, 20)">
+    <!-- Hex 1: Forest -->
+    <polygon points="50,15 80,32 80,68 50,85 20,68 20,32" fill="url(#hex-wood)" stroke="#fef08a" stroke-width="2" />
+    <circle cx="50" cy="50" r="10" fill="#fef9c3" stroke="#854d0e" stroke-width="1.5" />
+    <text x="50" y="54" font-family="sans-serif" font-size="10" font-weight="bold" fill="#713f12" text-anchor="middle">8</text>
+
+    <!-- Hex 2: Pasture -->
+    <polygon points="105,15 135,32 135,68 105,85 75,68 75,32" fill="#84cc16" stroke="#fef08a" stroke-width="2" />
+    <circle cx="105" cy="50" r="10" fill="#fef9c3" stroke="#854d0e" stroke-width="1.5" />
+    <text x="105" y="54" font-family="sans-serif" font-size="10" font-weight="bold" fill="#713f12" text-anchor="middle">5</text>
+
+    <!-- Hex 3: Brick Hill -->
+    <polygon points="78,63 108,80 108,116 78,133 48,116 48,80" fill="url(#hex-brick)" stroke="#fef08a" stroke-width="2" />
+    <circle cx="78" cy="98" r="10" fill="#fef9c3" stroke="#854d0e" stroke-width="1.5" />
+    <text x="78" y="102" font-family="sans-serif" font-size="10" font-weight="bold" fill="#b91c1c" text-anchor="middle">6</text>
+
+    <!-- Hex 4: Wheat Field -->
+    <polygon points="133,63 163,80 163,116 133,133 103,116 103,80" fill="url(#hex-wheat)" stroke="#fef08a" stroke-width="2" />
+    <circle cx="133" cy="98" r="10" fill="#fef9c3" stroke="#854d0e" stroke-width="1.5" />
+    <text x="133" y="102" font-family="sans-serif" font-size="10" font-weight="bold" fill="#713f12" text-anchor="middle">9</text>
+
+    <!-- Little settlements and roads -->
+    <rect x="44" y="60" width="12" height="10" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.5" />
+    <polygon points="50,52 42,60 58,60" fill="#2563eb" />
+    <line x1="50" y1="65" x2="72" y2="78" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Dice -->
+    <g transform="translate(15, 115)">
+      <rect width="24" height="24" rx="4" fill="#ffffff" stroke="#78350f" stroke-width="1.5" />
+      <circle cx="6" cy="6" r="2" fill="#dc2626" />
+      <circle cx="12" cy="12" r="2" fill="#dc2626" />
+      <circle cx="18" cy="18" r="2" fill="#dc2626" />
+    </g>
+    <g transform="translate(43, 125)">
+      <rect width="24" height="24" rx="4" fill="#fef08a" stroke="#78350f" stroke-width="1.5" />
+      <circle cx="6" cy="6" r="2" fill="#78350f" />
+      <circle cx="18" cy="6" r="2" fill="#78350f" />
+      <circle cx="6" cy="18" r="2" fill="#78350f" />
+      <circle cx="18" cy="18" r="2" fill="#78350f" />
+    </g>
+  </g>
+
+  <!-- Hot Cocoa Mug on Coaster -->
+  <g transform="translate(265, 45)">
+    <!-- Coaster -->
+    <ellipse cx="60" cy="130" rx="45" ry="14" fill="#78350f" stroke="#451a03" stroke-width="2" />
+    <!-- Mug Body -->
+    <rect x="25" y="45" width="65" height="75" rx="10" fill="url(#cocoa-mug)" stroke="#78350f" stroke-width="3" />
+    <!-- Mug Handle -->
+    <path d="M 90 60 C 112 60, 112 100, 90 105" fill="none" stroke="#78350f" stroke-width="8" stroke-linecap="round" />
+    <path d="M 90 60 C 112 60, 112 100, 90 105" fill="none" stroke="#d97706" stroke-width="4" stroke-linecap="round" />
+    <!-- Marshmallows & Steam -->
+    <ellipse cx="57" cy="45" rx="30" ry="8" fill="#451a03" />
+    <rect x="42" y="38" width="10" height="8" rx="3" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <rect x="58" y="41" width="10" height="7" rx="3" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <rect x="50" y="34" width="9" height="7" rx="3" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <!-- Steam Curves -->
+    <path d="M 45 28 Q 40 16 48 8" fill="none" stroke="#fef3c7" stroke-width="2.5" stroke-linecap="round" opacity="0.6" />
+    <path d="M 60 26 Q 66 14 58 4" fill="none" stroke="#fef3c7" stroke-width="2.5" stroke-linecap="round" opacity="0.75" />
+    <path d="M 72 29 Q 78 19 72 10" fill="none" stroke="#fef3c7" stroke-width="2.5" stroke-linecap="round" opacity="0.5" />
+  </g>
+
+  <!-- Retro Pixel Tag / Overlay Badge -->
+  <g transform="translate(16, 16)">
+    <rect width="98" height="22" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5" />
+    <text x="49" y="15" font-family="monospace" font-size="10" font-weight="bold" fill="#a5b4fc" text-anchor="middle">BOARD GAMES</text>
+  </g>
+</svg>
+

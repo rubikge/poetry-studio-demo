@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" fill="none">
+  <defs>
+    <linearGradient id="tea-bg" x1="0" y1="0" x2="400" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="50%" stop-color="#312e81" />
+      <stop offset="100%" stop-color="#4338ca" />
+    </linearGradient>
+    <linearGradient id="teapot-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="50%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+    <radialGradient id="moon-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#fef08a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="400" height="200" fill="url(#tea-bg)" />
+
+  <!-- Dorm Window on Left with Night Sky & Stars -->
+  <g transform="translate(40, 25)">
+    <!-- Window Frame -->
+    <rect width="100" height="120" rx="4" fill="#0f172a" stroke="#cbd5e1" stroke-width="3" />
+    <!-- Window Cross panes -->
+    <line x1="50" y1="0" x2="50" y2="120" stroke="#cbd5e1" stroke-width="2" />
+    <line x1="0" y1="60" x2="100" y2="60" stroke="#cbd5e1" stroke-width="2" />
+    <!-- Crescent Moon outside -->
+    <circle cx="75" cy="30" r="14" fill="url(#moon-glow)" />
+    <path d="M 80 20 A 12 12 0 1 0 80 40 A 15 15 0 0 1 80 20 Z" fill="#fef08a" />
+    <!-- Twinkling stars -->
+    <circle cx="25" cy="25" r="1.5" fill="#ffffff" />
+    <circle cx="35" cy="45" r="1.5" fill="#ffffff" />
+    <circle cx="20" cy="85" r="1" fill="#ffffff" />
+    <circle cx="75" cy="90" r="1.5" fill="#ffffff" />
+  </g>
+
+  <!-- Steaming Teapot & Ceramic Cups on Table -->
+  <g transform="translate(170, 50)">
+    <!-- Teapot Body -->
+    <ellipse cx="60" cy="75" rx="35" ry="30" fill="url(#teapot-metal)" stroke="#475569" stroke-width="2" />
+    <!-- Teapot Lid -->
+    <ellipse cx="60" cy="45" rx="18" ry="6" fill="#64748b" stroke="#334155" stroke-width="1.5" />
+    <circle cx="60" cy="38" r="4" fill="#f59e0b" />
+    <!-- Teapot Spout -->
+    <path d="M 28 65 C 10 60, 5 45, 12 40 C 15 45, 25 55, 30 55" fill="url(#teapot-metal)" stroke="#475569" stroke-width="1.5" />
+    <!-- Teapot Handle -->
+    <path d="M 90 55 C 115 55, 115 90, 88 95" fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round" />
+
+    <!-- Rising Steam Swirls -->
+    <path d="M 12 36 Q 5 20 16 10" fill="none" stroke="#e0e7ff" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+    <path d="M 16 32 Q 22 18 12 5" fill="none" stroke="#e0e7ff" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+
+    <!-- Ceramic Teacup -->
+    <g transform="translate(100, 65)">
+      <!-- Saucer -->
+      <ellipse cx="25" cy="35" rx="22" ry="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" />
+      <!-- Cup -->
+      <path d="M 12 18 L 16 33 Q 25 36 34 33 L 38 18 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+      <!-- Tea Liquid -->
+      <ellipse cx="25" cy="18" rx="13" ry="4" fill="#b45309" />
+      <!-- Tea steam -->
+      <path d="M 24 14 Q 28 4 23 -2" fill="none" stroke="#e0e7ff" stroke-width="1.5" stroke-linecap="round" opacity="0.6" />
+    </g>
+  </g>
+
+  <!-- Lo-Fi Beats Headphones resting on table -->
+  <g transform="translate(290, 60)">
+    <!-- Headband arc -->
+    <path d="M 15 70 C 15 25, 65 25, 65 70" fill="none" stroke="#0f172a" stroke-width="6" stroke-linecap="round" />
+    <path d="M 15 70 C 15 25, 65 25, 65 70" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" />
+    <!-- Left Earcup -->
+    <ellipse cx="14" cy="75" rx="8" ry="14" fill="#334155" stroke="#0f172a" stroke-width="2" />
+    <rect x="8" y="66" width="4" height="18" rx="2" fill="#f59e0b" />
+    <!-- Right Earcup -->
+    <ellipse cx="66" cy="75" rx="8" ry="14" fill="#334155" stroke="#0f172a" stroke-width="2" />
+    <rect x="68" y="66" width="4" height="18" rx="2" fill="#f59e0b" />
+  </g>
+
+  <!-- Retro Pixel Tag / Overlay Badge -->
+  <g transform="translate(16, 16)">
+    <rect width="115" height="22" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.5" />
+    <text x="57" y="15" font-family="monospace" font-size="10" font-weight="bold" fill="#c7d2fe" text-anchor="middle">CHILL &amp; LO-FI</text>
+  </g>
+</svg>
+

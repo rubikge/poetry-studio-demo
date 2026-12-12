@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" fill="none">
+  <defs>
+    <linearGradient id="study-bg" x1="0" y1="0" x2="400" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="60%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#042f2e" />
+    </linearGradient>
+    <radialGradient id="lamp-light" cx="60%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.45" />
+      <stop offset="70%" stop-color="#fef08a" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#fef08a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="400" height="200" fill="url(#study-bg)" />
+  <!-- Warm Study Lamp Cone of Light -->
+  <polygon points="260,20 120,200 400,200" fill="url(#lamp-light)" />
+
+  <!-- Chalkboard with Physics formulas in background -->
+  <g transform="translate(40, 30)">
+    <rect width="180" height="90" rx="4" fill="#064e3b" stroke="#a16207" stroke-width="4" />
+    <!-- Magnetic Induction & Formulas -->
+    <text x="15" y="28" font-family="monospace" font-size="11" fill="#ecfdf5" opacity="0.9">∮ E · dl = -dΦ/dt</text>
+    <text x="15" y="48" font-family="monospace" font-size="11" fill="#a7f3d0" opacity="0.85">F = q(E + v × B)</text>
+    <!-- Wave diagram -->
+    <path d="M 15 72 Q 35 60 55 72 T 95 72 T 135 72" fill="none" stroke="#6ee7b7" stroke-width="1.5" />
+    <text x="145" y="75" font-family="monospace" font-size="9" fill="#fde047">λ = h/p</text>
+  </g>
+
+  <!-- Desk Lamp -->
+  <g transform="translate(250, 15)">
+    <!-- Base -->
+    <ellipse cx="60" cy="170" rx="28" ry="8" fill="#475569" stroke="#1e293b" stroke-width="2" />
+    <rect x="57" y="100" width="6" height="70" fill="#64748b" />
+    <!-- Arm joint -->
+    <circle cx="60" cy="100" r="6" fill="#0ea5e9" />
+    <!-- Upper arm angled -->
+    <line x1="60" y1="100" x2="30" y2="40" stroke="#64748b" stroke-width="6" stroke-linecap="round" />
+    <circle cx="30" cy="40" r="5" fill="#0ea5e9" />
+    <!-- Lamp shade -->
+    <polygon points="10,60 50,45 25,20" fill="#0284c7" stroke="#0369a1" stroke-width="2" />
+    <!-- Bulb glow -->
+    <circle cx="30" cy="55" r="7" fill="#fef08a" />
+  </g>
+
+  <!-- Open Textbook and Notebook on Desk -->
+  <g transform="translate(130, 120)">
+    <!-- Book Spine & Pages -->
+    <path d="M 20 45 Q 60 35 100 45 L 100 65 Q 60 55 20 65 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+    <path d="M 100 45 Q 140 35 180 45 L 180 65 Q 140 55 100 65 Z" fill="#f1f5f9" stroke="#334155" stroke-width="1.5" />
+    <!-- Spine binding -->
+    <rect x="98" y="44" width="4" height="22" fill="#0284c7" />
+
+    <!-- Text Lines -->
+    <line x1="30" y1="48" x2="90" y2="48" stroke="#94a3b8" stroke-width="1.5" />
+    <line x1="30" y1="53" x2="85" y2="53" stroke="#94a3b8" stroke-width="1.5" />
+    <line x1="30" y1="58" x2="70" y2="58" stroke="#94a3b8" stroke-width="1.5" />
+
+    <line x1="110" y1="48" x2="170" y2="48" stroke="#94a3b8" stroke-width="1.5" />
+    <line x1="110" y1="53" x2="160" y2="53" stroke="#94a3b8" stroke-width="1.5" />
+    <line x1="110" y1="58" x2="165" y2="58" stroke="#94a3b8" stroke-width="1.5" />
+
+    <!-- Eyeglasses resting on book -->
+    <g transform="translate(60, 25)">
+      <circle cx="20" cy="18" r="10" fill="none" stroke="#eab308" stroke-width="2" />
+      <circle cx="45" cy="18" r="10" fill="none" stroke="#eab308" stroke-width="2" />
+      <line x1="30" y1="18" x2="35" y2="18" stroke="#eab308" stroke-width="2" />
+      <line x1="10" y1="18" x2="2" y2="12" stroke="#eab308" stroke-width="1.5" />
+      <line x1="55" y1="18" x2="63" y2="12" stroke="#eab308" stroke-width="1.5" />
+    </g>
+  </g>
+
+  <!-- Retro Pixel Tag / Overlay Badge -->
+  <g transform="translate(16, 16)">
+    <rect width="90" height="22" fill="#042f2e" stroke="#14b8a6" stroke-width="1.5" />
+    <text x="45" y="15" font-family="monospace" font-size="10" font-weight="bold" fill="#99f6e4" text-anchor="middle">STUDY POD</text>
+  </g>
+</svg>
+

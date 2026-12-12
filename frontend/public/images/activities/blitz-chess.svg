@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" fill="none">
+  <defs>
+    <linearGradient id="chess-bg" x1="0" y1="0" x2="400" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1c1917" />
+      <stop offset="50%" stop-color="#292524" />
+      <stop offset="100%" stop-color="#44403c" />
+    </linearGradient>
+    <linearGradient id="clock-case" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="400" height="200" fill="url(#chess-bg)" />
+
+  <!-- Perspective Chessboard on Left -->
+  <g transform="translate(40, 40)">
+    <!-- Board Base Rim -->
+    <polygon points="10,120 180,120 220,30 50,30" fill="#78350f" stroke="#451a03" stroke-width="2" />
+    <!-- Chequered board pattern -->
+    <g opacity="0.9">
+      <!-- Row 1 -->
+      <polygon points="50,30 92,30 84,52 40,52" fill="#fed7aa" />
+      <polygon points="92,30 135,30 128,52 84,52" fill="#9a3412" />
+      <polygon points="135,30 177,30 172,52 128,52" fill="#fed7aa" />
+      <polygon points="177,30 220,30 216,52 172,52" fill="#9a3412" />
+      <!-- Row 2 -->
+      <polygon points="40,52 84,52 74,75 28,75" fill="#9a3412" />
+      <polygon points="84,52 128,52 120,75 74,75" fill="#fed7aa" />
+      <polygon points="128,52 172,52 165,75 120,75" fill="#9a3412" />
+      <polygon points="172,52 216,52 210,75 165,75" fill="#fed7aa" />
+      <!-- Row 3 -->
+      <polygon points="28,75 74,75 62,98 16,98" fill="#fed7aa" />
+      <polygon points="74,75 120,75 110,98 62,98" fill="#9a3412" />
+      <polygon points="120,75 165,75 156,98 110,98" fill="#fed7aa" />
+      <polygon points="165,75 210,75 202,98 156,98" fill="#9a3412" />
+      <!-- Row 4 -->
+      <polygon points="16,98 62,98 50,120 4,120" fill="#9a3412" />
+      <polygon points="62,98 110,98 100,120 50,120" fill="#fed7aa" />
+      <polygon points="110,98 156,98 148,120 100,120" fill="#9a3412" />
+      <polygon points="156,98 202,98 194,120 148,120" fill="#fed7aa" />
+    </g>
+
+    <!-- Chess Knight Piece silhouette -->
+    <g transform="translate(90, 48)">
+      <ellipse cx="15" cy="40" rx="12" ry="4" fill="#1c1917" />
+      <path d="M 8 38 C 5 25, 9 16, 12 12 C 14 10, 16 8, 17 4 C 18 2, 22 5, 23 7 C 26 11, 25 15, 24 20 C 27 20, 29 25, 26 30 C 23 35, 20 38, 8 38 Z" fill="#09090b" stroke="#f59e0b" stroke-width="1.5" />
+      <circle cx="15" cy="12" r="1.5" fill="#fef08a" />
+    </g>
+
+    <!-- White Pawn Piece -->
+    <g transform="translate(135, 65)">
+      <ellipse cx="10" cy="30" rx="8" ry="3" fill="#cbd5e1" />
+      <path d="M 6 29 L 8 16 Q 10 14 12 16 L 14 29 Z" fill="#f8fafc" stroke="#64748b" stroke-width="1" />
+      <circle cx="10" cy="12" r="5" fill="#f8fafc" stroke="#64748b" stroke-width="1" />
+    </g>
+  </g>
+
+  <!-- Digital / Analog Dual Chess Clock on Right -->
+  <g transform="translate(250, 45)">
+    <!-- Wooden / Plastic Clock Case -->
+    <rect width="130" height="90" rx="8" fill="url(#clock-case)" stroke="#78350f" stroke-width="3" />
+    <!-- Clock buttons on top -->
+    <rect x="25" y="-8" width="30" height="8" rx="2" fill="#ef4444" stroke="#991b1b" stroke-width="1.5" />
+    <rect x="75" y="-12" width="30" height="12" rx="2" fill="#22c55e" stroke="#166534" stroke-width="1.5" />
+
+    <!-- Left Screen (White Player) -->
+    <rect x="15" y="20" width="46" height="40" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+    <text x="38" y="44" font-family="monospace" font-size="13" font-weight="bold" fill="#22c55e" text-anchor="middle">03:42</text>
+    <text x="38" y="54" font-family="monospace" font-size="7" fill="#64748b" text-anchor="middle">WHITE (MOVING)</text>
+
+    <!-- Right Screen (Black Player) -->
+    <rect x="69" y="20" width="46" height="40" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+    <text x="92" y="44" font-family="monospace" font-size="13" font-weight="bold" fill="#f8fafc" text-anchor="middle">04:18</text>
+    <text x="92" y="54" font-family="monospace" font-size="7" fill="#64748b" text-anchor="middle">BLACK</text>
+
+    <!-- Blitz 5+3 Badge -->
+    <rect x="40" y="70" width="50" height="12" rx="2" fill="#78350f" />
+    <text x="65" y="79" font-family="monospace" font-size="8" font-weight="bold" fill="#fef08a" text-anchor="middle">5 min + 3s</text>
+  </g>
+
+  <!-- Retro Pixel Tag / Overlay Badge -->
+  <g transform="translate(16, 16)">
+    <rect width="105" height="22" fill="#292524" stroke="#d97706" stroke-width="1.5" />
+    <text x="52" y="15" font-family="monospace" font-size="10" font-weight="bold" fill="#fef08a" text-anchor="middle">BLITZ CHESS</text>
+  </g>
+</svg>
+
